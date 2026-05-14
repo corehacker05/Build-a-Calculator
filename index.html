@@ -1,0 +1,130 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Calc | Advanced Calculator</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container d-flex justify-content-center align-items-center min-vh-100 py-4">
+    <div class="calculator-wrapper">
+      <!-- Premium Header -->
+      <div class="calc-header d-flex justify-content-between align-items-center mb-3">
+        <div class="d-flex align-items-center gap-2">
+          <div class="brand-icon">
+            <i class="bi bi-calculator-fill"></i>
+          </div>
+          <span class="brand-text">Sa..<span class="fw-light">Calc</span></span>
+        </div>
+        <div class="status-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+      </div>
+
+      <!-- Display Screen -->
+      <div class="calc-screen mb-4">
+        <div class="expression-preview" id="expressionPreview"></div>
+        <div class="result-display" id="resultDisplay">0</div>
+      </div>
+
+      <!-- Button Grid -->
+      <div class="calc-buttons">
+        <!-- Row 1: Clear, Delete, %, / -->
+        <div class="row g-3">
+          <div class="col-3">
+            <button class="btn calc-btn action-btn" data-action="clear">AC</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn action-btn" data-action="delete">⌫</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn operator-btn" data-op="%">%</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn operator-btn" data-op="/">÷</button>
+          </div>
+        </div>
+
+        <!-- Row 2: 7,8,9,* -->
+        <div class="row g-3">
+          <div class="col-3">
+            <button class="btn calc-btn number-btn" data-num="7">7</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn number-btn" data-num="8">8</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn number-btn" data-num="9">9</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn operator-btn" data-op="*">×</button>
+          </div>
+        </div>
+
+        <!-- Row 3: 4,5,6,- -->
+        <div class="row g-3">
+          <div class="col-3">
+            <button class="btn calc-btn number-btn" data-num="4">4</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn number-btn" data-num="5">5</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn number-btn" data-num="6">6</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn operator-btn" data-op="-">−</button>
+          </div>
+        </div>
+
+        <!-- Row 4: 1,2,3,+ -->
+        <div class="row g-3">
+          <div class="col-3">
+            <button class="btn calc-btn number-btn" data-num="1">1</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn number-btn" data-num="2">2</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn number-btn" data-num="3">3</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn operator-btn" data-op="+">+</button>
+          </div>
+        </div>
+
+        <!-- Row 5: 0, ., = -->
+        <div class="row g-3">
+          <div class="col-6">
+            <button class="btn calc-btn number-btn zero-btn" data-num="0">0</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn number-btn" data-num=".">.</button>
+          </div>
+          <div class="col-3">
+            <button class="btn calc-btn equals-btn" data-action="equals">=</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Keyboard hint footer -->
+      <div class="keyboard-hint mt-3 text-center">
+        <small><i class="bi bi-keyboard"></i> Keyboard supported: 0-9, + - * /, Enter, Backspace, Escape</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
